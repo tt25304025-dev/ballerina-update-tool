@@ -32,3 +32,5 @@ gradle-app.setting
 !gradle-wrapper.jar
 .gradletasknamecache
 out/
+config.bat
+node_modules
